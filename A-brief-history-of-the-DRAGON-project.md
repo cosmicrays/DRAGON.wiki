@@ -8,8 +8,6 @@ In the following years we further developed this initial seed by exploring diffe
 
 In doing so, although the originality in the code design has been mantained, we included some routines from the *public* version of [Galprop](http://galprop.stanford.edu), and we built new ones as well (some of them developed in collaboration with the group led by Dr. Iris Gebauer at KIT).
 
-Concerning the use of Galprop routines and data, we followed the rules of open source software (see the CREDITS page).
-
 The final outcome of our efforts was a new package that allows to reproduce the results of other codes (in particular [GALPROP](http://galprop.stanford.edu)) under the same assumptions, but -- under less simplified ones -- produces very different results (not reproducible by the other codes). 
 
 Most of these unique features are crucial to account for recent cosmic ray anomalies, as discussed in our publications (see e.g. [Evoli:2012](http://adsabs.harvard.edu/abs/2012PhRvL.108u1102E) and [Gaggero:2014](http://adsabs.harvard.edu/abs/2013PhRvL.111b1102G)).
